@@ -58,3 +58,4 @@ legalmente disponible para descarga. Respeta los derechos de autor y
 las condiciones de la plataforma de origen.
 
 El programa no incluye canciones ni ofrece alojamiento remoto.
+:D
