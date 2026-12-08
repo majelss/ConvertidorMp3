@@ -16,11 +16,9 @@ INSTALACIÓN
 2. Instala Python 3.10 o superior desde:
    https://www.python.org/downloads/windows/
    IMPORTANTE: marca "Add Python to PATH" durante la instalación.
-3. Ejecuta instalar.bat.
-4. Ejecuta instalar_ffmpeg.bat.
-   Si Windows te pide confirmar la instalación, acepta.
-5. Cierra las ventanas de terminal que estuvieran abiertas.
-6. Ejecuta iniciar.bat.
+3. Ejecuta instalar.bat (instala yt-dlp y FFmpeg automáticamente).
+4. Si instalaste FFmpeg por primera vez, cierra las ventanas de terminal que estuvieran abiertas.
+5. Ejecuta iniciar.bat.
 
 USO
 ---
@@ -45,7 +43,7 @@ REQUISITOS
 
 SOLUCIÓN DE PROBLEMAS
 ---------------------
-- "No se encontró FFmpeg": ejecuta instalar_ffmpeg.bat, cierra y vuelve
+- "No se encontró FFmpeg": ejecuta instalar.bat, cierra y vuelve
   a abrir la aplicación.
 - "No se encontró Python": instala Python y marca "Add Python to PATH".
 - Si yt-dlp deja de funcionar con una fuente, actualiza ejecutando:

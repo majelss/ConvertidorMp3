@@ -144,7 +144,7 @@ class ConverterApp:
         except Exception as exc:
             msg = str(exc)
             if "ffmpeg" in msg.lower() or "ffprobe" in msg.lower():
-                msg += "\n\nNo se encontró FFmpeg. Ejecuta instalar_ffmpeg.bat y vuelve a abrir el programa."
+                msg += "\n\nNo se encontró FFmpeg. Ejecuta instalar.bat y vuelve a abrir el programa."
             self.events.put(("error", msg))
 
     def _process_events(self):
